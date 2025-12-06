@@ -1,0 +1,17 @@
+
+body{background:#000;color:#fff;font-family:Arial;margin:0;}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#111;}
+header .logo{display:flex;align-items:center;gap:10px;}
+header img{width:45px;}
+nav a{margin:0 10px;color:white;text-decoration:none;font-weight:bold;}
+.hero{display:flex;justify-content:space-between;padding:60px;}
+.hero .left{width:45%;}
+.hero .right img{width:380px;margin-bottom:20px;border-radius:12px;}
+.grid{padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{background:#111;padding:20px;border-radius:10px;}
+.card img{width:100%;border-radius:10px;margin-bottom:10px;}
+.btn{display:inline-block;padding:12px 20px;border:1px solid #fff;margin-right:10px;color:#fff;}
+.page-title{padding:40px;font-size:32px;font-weight:bold;}
+form{padding:40px;max-width:500px;margin:auto;display:flex;flex-direction:column;}
+form input,form textarea{padding:12px;margin-bottom:15px;border-radius:8px;border:none;}
+form button{padding:12px;background:white;color:black;border:none;font-weight:bold;}
